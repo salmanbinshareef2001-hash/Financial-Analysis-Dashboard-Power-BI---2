@@ -44,8 +44,3 @@ The dashboard provides clear insights into sales performance, profitability, pro
 * Year Filter
 * Monthly Filter
 * Product Filter
-
-
-
-**Salman Faris**
-MBA – Marketing & Business Analytics
